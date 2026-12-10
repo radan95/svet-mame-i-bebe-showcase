@@ -31,7 +31,7 @@ flowchart LR
 
 **One app for three stages of life.** Tracking a cycle, planning a pregnancy and being pregnant are different needs, but often the same person. The app changes with her, so she does not have to start again somewhere else.
 
-**Local language from the start.** Serbian, Croatian, Bosnian, Montenegrin and Macedonian are separate versions, with content written for the region.
+**Local language from the start.** Croatian/Serbian, Bosnian, Montenegrin and Macedonian are all supported, with content written for the region.
 
 **AI as support, not as a doctor.** Ana, the AI companion, understands which stage the user is in. She gives general information and encouragement, and points to a doctor when a question calls for one.
 
